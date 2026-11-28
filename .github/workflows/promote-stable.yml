@@ -16,7 +16,7 @@ permissions:
   pull-requests: read
 
 concurrency:
-  group: release-${{ github.ref }}
+  group: promote-stable-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
